@@ -1,0 +1,4 @@
+interface:
+  display_name: "动效制作与渲染"
+  short_description: "按新口播重排动作时间，在同一工程中预览、渲染 MP4 并检查成片。"
+  default_prompt: "请用 $remotion-video-production 读取工程和我的口播，按真实动词调整动作，导出 MP4 并核对同步与画幅。"

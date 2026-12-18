@@ -1,0 +1,31 @@
+# 本地工作区
+/input/
+/output/
+/work/
+/renders/
+/assets/
+/public/
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+# 配置及素材
+.env
+.env.*
+*.key
+*.pem
+*.mp4
+*.mov
+*.MOV
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.png
+*.jpg
+*.jpeg
+*.zip

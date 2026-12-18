@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频风格拆解"
+  short_description: "对齐参考片的口播、画面和声音，标注动作的开始、落定与交接。"
+  default_prompt: "请用 $video-style-distiller 拆这段参考，逐句写出哪个词让谁发生了什么变化，标注时间和不确定项。"
